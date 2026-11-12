@@ -1,0 +1,1 @@
+_Separate pages for each primary interface in your project. Each distinct interface (e.g., homepage, report pages, login screens) should have a dedicated page._
