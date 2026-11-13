@@ -1,1 +1,16 @@
+**Authors:** Bea Eggleston
+
 _This page should include a brief introduction of your product (i.e., an abbreviated section based on Lab 1 Section 1 and Lab 2 Section 1)._
+
+At small cafes, coffee shops, local restaurants, and other places in the hospitality industry, the atmosphere of a venue directly impacts customer satisfaction and dwell time. Solutions exist in the form of customer-interactive music management tools, but most come with limitations and compromises. RhythmiQ is a cheap solution that runs on the web and requires no additional hardware.
+
+Table of contents goes here!!!
+* [Home](https://github.com/jametel/f26-team-blue/wiki)
+* [Glossary & Definitions](https://github.com/jametel/f26-team-blue/wiki/Glossary-&-Definitions)
+* [Interface](https://github.com/jametel/f26-team-blue/wiki/Interface)
+  * Add
+  * subpages
+  * here!
+* [Process](https://github.com/jametel/f26-team-blue/wiki/Process)
+* [References](https://github.com/jametel/f26-team-blue/wiki/References)
+* [Task](https://github.com/jametel/f26-team-blue/wiki/Task)
