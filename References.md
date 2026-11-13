@@ -1,7 +1,5 @@
 **Authors:** Bea Eggleston
 
-_This page should be an updated set of references that your team has maintained throughout CS 410 and CS 411W. (Update for labs 1 and 2)_
-
 * Broadcast Music, Inc. (BMI). (2023, April 24). New BMI/NRG study confirms consumers eat, drink, and spend more when listening to music. https://www.bmi.com/news/entry/new-bmi-nrg-study-confirms-consumers-eat-drink-spend-more-when-listening
 * Borjo Coffeehouse. (n.d.). Interior of Borjo Coffeehouse [Photograph]. https://borjocoffeehouse.com/
 * Cambridge Dictionary. (2021, December 9). Vibe. https://dictionary.cambridge.org/us/dictionary/english/vibe
