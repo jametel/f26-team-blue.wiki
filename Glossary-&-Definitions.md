@@ -1,7 +1,5 @@
 **Authors:** Bea Eggleston
 
-_This is an updated version of the list of terms your team has maintained through CS 410 and CS 411W._
-
 * API (Application Programming Interface) – set of protocols allowing software applications to communicate with each other
 * ASCAP (American Society of Composers, Authors and Publishers) – U.S. performing rights organization licensing music for commercial use
 * BMI (Broadcast Music Inc.) – U.S. performing rights organization managing commercial music licensing on behalf of songwriters and publishers
