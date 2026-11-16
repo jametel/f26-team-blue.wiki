@@ -4,7 +4,7 @@ _Key workflows users will engage with._
 Authors: Alanna Ivey 
 ***
 
-## Process: Account Creation & Onboarding
+## Process: Account Creation and Onboarding 
 Covers user registration and a walkthrough on how to request music. 
 
 
