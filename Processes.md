@@ -8,7 +8,7 @@ Authors: Alanna Ivey
 Covers user registration and a walkthrough on how to request music. 
 
 
-## Process: Searching for Songs
+## Process: [[Searching for Songs]]
 
 ## Process: Owner/Staff Login
 
