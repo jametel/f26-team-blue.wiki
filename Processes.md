@@ -12,4 +12,4 @@ Covers user registration and a walkthrough on how to request music.
 
 ## Process: [[Owner/Staff Login]]
 
-## Process: Payment
+## Process: [[Payment]]
