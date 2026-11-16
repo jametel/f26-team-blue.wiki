@@ -1,0 +1,1 @@
+Covers how users can sign up and what features come along with requesting music.
