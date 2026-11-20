@@ -1,7 +1,9 @@
+**Authors:** Alanna Ivey 
+_Instructions for performing core tasks within each interface (e.g., logging in, adding data, generating reports)._
+
 Task Overview 
 
 ***
-Authors: Alanna Ivey 
 
 ## Task: [[Create an Account]]
 How to create a RythmiQ account using the registration page. 
