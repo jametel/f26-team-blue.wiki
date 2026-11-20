@@ -13,4 +13,4 @@ At small cafes, coffee shops, local restaurants, and other places in the hospita
   * here!
 * [Process](https://github.com/jametel/f26-team-blue/wiki/Process)
 * [References](https://github.com/jametel/f26-team-blue/wiki/References)
-* [Task](https://github.com/jametel/f26-team-blue/wiki/Task)
+* [Tasks](https://github.com/jametel/f26-team-blue/wiki/Tasks)
