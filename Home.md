@@ -7,8 +7,10 @@ At small cafes, coffee shops, local restaurants, and other places in the hospita
 * [Glossary & Definitions](https://github.com/jametel/f26-team-blue/wiki/Glossary-&-Definitions)
 * [Interface](https://github.com/jametel/f26-team-blue/wiki/Interface)
   * [Interface: Home Page](https://github.com/jametel/f26-team-blue/wiki/Interface:-Home-Page)
-  * subpages
-  * here!
+  * [Interface: Login Page](https://github.com/jametel/f26-team-blue/wiki/Interface:-Login-page)
+  * [Interface: Owner Dashboard](https://github.com/jametel/f26-team-blue/wiki/Interface:-Owner-Dashboard)
+  * [Interface: Song Search](https://github.com/jametel/f26-team-blue/wiki/Interface:-Song-Search)
+  * [Interface: Staff Dashboard](https://github.com/jametel/f26-team-blue/wiki/Interface:-Staff-Dashboard)
 * [Process](https://github.com/jametel/f26-team-blue/wiki/Process)
 * [References](https://github.com/jametel/f26-team-blue/wiki/References)
 * [Tasks](https://github.com/jametel/f26-team-blue/wiki/Tasks)
