@@ -6,7 +6,7 @@ At small cafes, coffee shops, local restaurants, and other places in the hospita
 * [Home](https://github.com/jametel/f26-team-blue/wiki)
 * [Glossary & Definitions](https://github.com/jametel/f26-team-blue/wiki/Glossary-&-Definitions)
 * [Interface](https://github.com/jametel/f26-team-blue/wiki/Interface)
-  * Add
+  * [Interface: Home Page] (https://github.com/jametel/f26-team-blue/wiki/Interface:-Home-Page)
   * subpages
   * here!
 * [Process](https://github.com/jametel/f26-team-blue/wiki/Process)
