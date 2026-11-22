@@ -1,7 +1,7 @@
 _Key workflows users will engage with._
 
 ***
-Authors: Alanna Ivey 
+Authors: Alanna Ivey , Spencer Hall
 ***
 
 ## Process: [[Account Creation and Onboarding]] 
