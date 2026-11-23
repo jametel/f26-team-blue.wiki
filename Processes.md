@@ -1,14 +1,14 @@
 _Key workflows users will engage with._
 
 ***
-Authors: Alanna Ivey , Spencer Hall
+Authors: Alanna Ivey, Spencer Hall, Bea Eggleston
 ***
 
-## Process: [[Account Creation and Onboarding]] 
+## Process: [[Account Creation and Onboarding|Process: Account Creation and Onboarding]] 
 Covers user registration and a walkthrough on how to request music. 
 
 
-## Process: [[Searching for Songs]]
+## Process: [[Searching for Songs|Process: Searching for Songs]]
 
 A walkthrough on how to search and request songs. 
 [The user does the music brainz search]
@@ -21,12 +21,10 @@ A walkthrough on how to search and request songs.
 3. Playback Link Generation (`get_track_browser_url`): Extracts the track's `external_url` and `spotify_uri`, enabling the application to launch the resolved track directly in a browser window.
 
 
-## Process: [[Owner/Staff Login]]
+## Process: [[Owner/Staff Login|Process: Owner/Staff Login]]
 
 Covers how to use the professional side of RythmiQ and how to navigate as a business. 
 
-## Process: [[Payment]]
+## Process: [[Payment|Process: Payment]]
 
 A walkthrough of what payment will look like.
-
-
