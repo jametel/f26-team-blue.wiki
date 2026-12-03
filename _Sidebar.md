@@ -1,7 +1,7 @@
 
 ## Table of Contents 
 
-## Authors: Alanna Ivey
+Authors: Alanna Ivey
 
 ### General
 - [Home](Home)
