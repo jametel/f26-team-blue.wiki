@@ -23,7 +23,7 @@
 - [Login Page](Interface:-Login-page)
 - [Song Search](Interface:-Song-Search)
 - [Owner Dashboard](Interface:-Owner-Dashboard)
-- [Staff Dashboard](Interface:-Staff-Dashboard)
+- [Staff Dashboard](https://github.com/jametel/f26-team-blue/wiki/Interface:-Staff-Dashboard)
 
 ---
 
