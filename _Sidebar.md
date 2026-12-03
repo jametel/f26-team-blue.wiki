@@ -1,5 +1,7 @@
 
-## RhytmiQ Documentation
+## Table of Contents 
+
+## Authors: Alanna Ivey
 
 ### General
 - [Home](Home)
