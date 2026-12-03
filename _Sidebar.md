@@ -13,7 +13,7 @@
 - [Account Creation & Onboarding](Process:-Account-Creation-and-Onboarding)
 - [Owner & Staff Login](Process:-Owner-Staff-Login)
 - [Searching for Songs](Process:-Searching-for-Songs)
-- [Payment & Priority Boost](Process:-Payment)
+- [Payment & Priority Boost](https://github.com/jametel/f26-team-blue/wiki/Process:-Payment)
 
 ---
 
