@@ -45,7 +45,6 @@ Guests can still submit ordinary song requests without purchasing priority.
 
 Visit RhytmiQ and select **Log In** or **Register**. A registered account is required to buy priority because the payment must be associated with a specific customer and song request.
 
-*Screenshot to add: RhytmiQ login or registration screen.*
 
 ### Step 2 — Find and request a song
 
@@ -53,7 +52,6 @@ Select the appropriate venue, search for a song by title or artist, and submit a
 
 The song request is evaluated against venue restrictions and staff review rules. Only approved requests can enter the queue and become eligible for the current priority checkout prototype.
 
-*Screenshot to add: Song search results and the song request interface.*
 
 ### Step 3 — Select an approved request for Priority Boost
 
@@ -61,7 +59,6 @@ After staff approval, the customer can select an approved, queued request for a 
 
 **Current prototype:** This action is available on a separate **Priority Payment Demo** page rather than the regular Customer Dashboard. The demonstration page lists eligible requests and displays a **Test $1.00 Priority Checkout** button. The price is a configurable **test value**, not a confirmed production price.
 
-*Screenshot to add: Priority Payment Demo showing an approved song and the purple checkout button.*
 
 ### Step 4 — Complete Stripe Checkout
 
@@ -69,7 +66,6 @@ When the customer selects the checkout button, Django creates a pending payment 
 
 In the **Stripe Sandbox** environment, the customer can complete checkout using Stripe-provided test payment details. No real money is transferred during this demonstration. RhytmiQ does not collect or store the card number in its Django database.
 
-*Screenshot to add: Stripe Checkout with the visible “Sandbox” label and Priority Boost amount. Hide or crop all entered personal/payment details.*
 
 ### Step 5 — Confirm the payment status
 
@@ -77,7 +73,6 @@ After checkout, Stripe is expected to send a `checkout.session.completed` event 
 
 **Intended result:** The payment changes from `PENDING` to `COMPLETED` in PostgreSQL. **Current verification status:** Checkout was demonstrated successfully, but the last observed payment record remained `PENDING`; webhook delivery or processing still needs to be resolved.
 
-*Screenshot to add once fixed: successful Stripe test event alongside the corresponding `COMPLETED` payment record (with secrets hidden).*
 
 ### Step 6 — Receive priority in the queue (planned)
 
