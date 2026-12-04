@@ -20,7 +20,6 @@ RhytmiQ is a web application with role-aware pages. Visitors can explore music w
 | [Song Search](https://github.com/jametel/f26-team-blue/wiki/Interface:-Song-Search) | Guests and registered users | Finds songs and submits venue-specific requests. |
 | [Staff Dashboard](https://github.com/jametel/f26-team-blue/wiki/Interface:-Staff-Dashboard) | Authorized venue staff | Reviews requests and manages queue entries. |
 | [Owner Dashboard](https://github.com/jametel/f26-team-blue/wiki/Interface:-Owner-Dashboard) | Venue owner | Views request statistics and manages venue team access. |
-| Customer Dashboard (not yet a separate wiki page) | Customers | Displays previously submitted requests and their status. |
 
 
 
