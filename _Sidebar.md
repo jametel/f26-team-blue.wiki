@@ -11,20 +11,20 @@ Authors: Alanna Ivey
 ---
 
 ### Processes
-- [Process Overview](Processes)
-- [Account Creation & Onboarding](Process:-Account-Creation-and-Onboarding)
-- [Owner & Staff Login](Process:-Owner-Staff-Login)
-- [Searching for Songs](Process:-Searching-for-Songs)
+- [Process Overview](https://github.com/jametel/f26-team-blue/wiki/Processes)
+- [Account Creation & Onboarding](https://github.com/jametel/f26-team-blue/wiki/Process:-Account-Creation-and-Onboarding)
+- [Owner & Staff Login](https://github.com/jametel/f26-team-blue/wiki/Process:-Owner-Staff-Login)
+- [Searching for Songs](https://github.com/jametel/f26-team-blue/wiki/Process:-Searching-for-Songs)
 - [Payment & Priority Boost](https://github.com/jametel/f26-team-blue/wiki/Process:-Payment)
 
 ---
 
 ### Interfaces
-- [Interface Overview](Interface)
-- [Home Page](Interface:-Home-Page)
-- [Login Page](Interface:-Login-page)
-- [Song Search](Interface:-Song-Search)
-- [Owner Dashboard](Interface:-Owner-Dashboard)
+- [Interface Overview](https://github.com/jametel/f26-team-blue/wiki/Interface)
+- [Home Page](https://github.com/jametel/f26-team-blue/wiki/Interface:-Home-Page)
+- [Login Page](https://github.com/jametel/f26-team-blue/wiki/Interface:-Login-page)
+- [Song Search](https://github.com/jametel/f26-team-blue/wiki/Interface:-Song-Search)
+- [Owner Dashboard](https://github.com/jametel/f26-team-blue/wiki/Interface:-Owner-Dashboard)
 - [Staff Dashboard](https://github.com/jametel/f26-team-blue/wiki/Interface:-Staff-Dashboard)
 
 ---
