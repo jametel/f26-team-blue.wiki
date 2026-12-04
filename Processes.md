@@ -1,5 +1,3 @@
-_Key workflows users will engage with._
-
 ***
 Authors: Alanna Ivey, Spencer Hall, Bea Eggleston
 ***
