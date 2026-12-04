@@ -7,8 +7,6 @@ RhytmiQ allows customers to search for and request songs at a participating venu
 
 The payment flow is being developed using **Stripe Checkout**, which provides a hosted payment page. RhytmiQ's Django backend creates a Checkout session and records a pending payment in PostgreSQL. Stripe sends an event to the application's webhook when checkout completes. The backend is designed to verify that event before updating the payment record.
 
-> **Prototype note:** The test checkout has successfully opened in Stripe Sandbox, and RhytmiQ has stored a `PENDING` payment record. Automatic confirmation as `COMPLETED` has **not yet been verified end-to-end**, and paying does **not yet change a song's queue priority**. The walkthrough below describes the intended experience and identifies current prototype limitations.
-
 ## Process at a Glance
 
 ```mermaid
